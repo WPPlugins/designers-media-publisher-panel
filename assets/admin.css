@@ -1,0 +1,461 @@
+/* WordPress-native tabbed control panel styling */
+.dmpp-wrap {
+	max-width: 980px;
+}
+
+.dmpp-header-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 8px 0 12px;
+	flex-wrap: wrap;
+}
+
+.dmpp-header-bar h1 {
+	margin: 0;
+	padding: 0;
+}
+
+.dmpp-subtitle {
+	margin: 4px 0 0;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.dmpp-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 5px 12px;
+	border-radius: 999px;
+	font-size: 12.5px;
+	font-weight: 600;
+	border: 1px solid transparent;
+}
+
+.dmpp-pill .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.dmpp-pill-active {
+	background: #edfaef;
+	color: #007017;
+	border-color: #a7e2b2;
+}
+
+.dmpp-pill-inactive {
+	background: #f0f0f1;
+	color: #50575e;
+	border-color: #c3c4c7;
+}
+
+.dmpp-nav-tabs {
+	margin-bottom: 18px;
+}
+
+.dmpp-section-block {
+	margin-top: 22px;
+}
+
+.dmpp-section-header-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 10px;
+	flex-wrap: wrap;
+}
+
+.dmpp-section-title {
+	margin: 0 0 8px;
+	font-size: 18px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.dmpp-section-header-row .dmpp-section-title {
+	margin-bottom: 0;
+}
+
+.dmpp-divider {
+	border: 0;
+	border-top: 1px solid #dcdcde;
+	margin: 0 0 16px;
+}
+
+.dmpp-lead-text {
+	margin: 0 0 16px;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #1d2327;
+}
+
+.dmpp-muted-inline {
+	color: #50575e;
+	font-size: 13px;
+}
+
+.dmpp-inline-action-form {
+	margin: 0 0 12px;
+}
+
+.dmpp-primary-btn {
+	padding: 6px 18px !important;
+	height: auto !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+}
+
+.dmpp-apply-line {
+	margin: 10px 0 0;
+	font-size: 13px;
+	color: #50575e;
+}
+
+/* Active status row */
+.dmpp-status-row {
+	display: grid;
+	grid-template-columns: 220px 1fr;
+	gap: 20px;
+	align-items: start;
+	padding: 6px 0;
+}
+
+.dmpp-status-label {
+	font-size: 14px;
+	font-weight: 500;
+	color: #1d2327;
+	padding-top: 2px;
+}
+
+.dmpp-status-value {
+	display: grid;
+	gap: 10px;
+	justify-items: start;
+}
+
+.dmpp-active-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	color: #2271b1;
+	font-size: 14px;
+	font-weight: 500;
+}
+
+/* Bordered settings card */
+.dmpp-card {
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	margin-top: 12px;
+}
+
+.dmpp-card-row {
+	display: grid;
+	grid-template-columns: minmax(220px, 320px) 1fr;
+	gap: 28px;
+	padding: 18px 20px;
+	align-items: start;
+}
+
+.dmpp-card-row + .dmpp-card-row {
+	border-top: 1px solid #dcdcde;
+}
+
+.dmpp-card-control {
+	display: grid;
+	gap: 8px;
+	justify-items: start;
+}
+
+.dmpp-card-control textarea {
+	width: 100%;
+}
+
+.dmpp-control-label {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.dmpp-checkbox-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+	color: #1d2327;
+}
+
+.dmpp-category-list {
+	display: grid;
+	gap: 6px;
+	max-height: 180px;
+	overflow-y: auto;
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	background: #f9f9f9;
+	box-sizing: border-box;
+}
+
+.dmpp-default-list {
+	margin: 4px 0 0;
+	padding-left: 18px;
+	color: #50575e;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.dmpp-card-desc p {
+	margin: 0;
+	color: #50575e;
+	font-size: 13px;
+	font-style: italic;
+	line-height: 1.55;
+}
+
+/* Dashboard & Tracked Posts summary grid */
+.dmpp-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.dmpp-summary-grid-3 {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dmpp-summary-bar-card {
+	margin-bottom: 14px;
+}
+
+.dmpp-summary-item {
+	padding: 16px 18px;
+	display: grid;
+	gap: 6px;
+}
+
+.dmpp-summary-item + .dmpp-summary-item {
+	border-left: 1px solid #dcdcde;
+}
+
+.dmpp-summary-label {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.dmpp-summary-value {
+	font-size: 18px;
+	color: #1d2327;
+}
+
+.dmpp-empty-state {
+	padding: 20px;
+}
+
+.dmpp-empty-state p {
+	margin: 0;
+	color: #50575e;
+}
+
+/* Tracked posts table */
+.dmpp-posts-table th,
+.dmpp-posts-table td {
+	vertical-align: middle;
+}
+
+.dmpp-row-meta {
+	margin-top: 4px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.dmpp-excluded-note {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.dmpp-status-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 9px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.dmpp-status-badge .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+.dmpp-status-assigned {
+	background: #edfaef;
+	color: #007017;
+}
+
+.dmpp-status-unassigned {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+.dmpp-status-unchecked {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.dmpp-actions-cell {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+
+.dmpp-clicks-count {
+	font-size: 14px;
+	color: #1d2327;
+}
+
+.dmpp-table-footnote {
+	margin-top: 8px;
+}
+
+.dmpp-connection-result {
+	margin: 4px 0 0;
+	min-height: 18px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.dmpp-connection-result.is-success { color: #007017; }
+.dmpp-connection-result.is-error { color: #d63638; }
+.dmpp-connection-result.is-loading { color: #50575e; }
+
+.dmpp-env-table th {
+	width: 220px;
+	font-weight: 600;
+}
+
+.dmpp-danger-btn {
+	color: #b32d2e !important;
+	border-color: #b32d2e !important;
+}
+
+.dmpp-danger-btn:hover {
+	background: #fcf0f1 !important;
+}
+
+/* FAQ accordion inside bordered card */
+.dmpp-faq-card {
+	padding: 0;
+}
+
+.dmpp-faq-item {
+	padding: 14px 20px;
+}
+
+.dmpp-faq-item + .dmpp-faq-item {
+	border-top: 1px solid #dcdcde;
+}
+
+.dmpp-faq-item summary {
+	cursor: pointer;
+	font-size: 13.5px;
+	font-weight: 600;
+	color: #1d2327;
+	line-height: 1.4;
+}
+
+.dmpp-faq-item p {
+	margin: 8px 0 0;
+	color: #50575e;
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+.dmpp-legal-footer {
+	margin-top: 20px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+@media (max-width: 782px) {
+	.dmpp-status-row,
+	.dmpp-card-row {
+		grid-template-columns: 1fr;
+		gap: 10px;
+	}
+
+	.dmpp-summary-grid,
+	.dmpp-summary-grid-3 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.dmpp-summary-item + .dmpp-summary-item {
+		border-left: 0;
+		border-top: 1px solid #dcdcde;
+	}
+}
+
+.dmpp-row-feedback {
+	flex-basis: 100%;
+	font-size: 12px;
+	font-weight: 600;
+	margin-top: 2px;
+}
+
+.dmpp-row-feedback.is-success { color: #007017; }
+.dmpp-row-feedback.is-error { color: #d63638; }
+.dmpp-row-feedback.is-loading { color: #50575e; }
+
+.dmpp-status-unapproved {
+	background: #fcf9e8;
+	color: #996800;
+}
+
+.dmpp-job-slot {
+	min-height: 44px;
+	margin: 12px 0;
+	display: flex;
+	align-items: stretch;
+}
+
+.dmpp-job-banner {
+	width: 100%;
+	min-height: 44px;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 8px 14px;
+	border-radius: 3px;
+	border-left: 4px solid #c3c4c7;
+	background: #f6f7f7;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.dmpp-job-banner.is-running {
+	border-left-color: #2271b1;
+	background: #f0f6fc;
+	color: #1d2327;
+}
+
+.dmpp-job-banner.is-completed {
+	border-left-color: #00a32a;
+	background: #edfaef;
+	color: #1d2327;
+}
+
+.dmpp-job-banner.is-warning,
+.dmpp-job-banner.is-error {
+	border-left-color: #dba617;
+	background: #fcf9e8;
+	color: #1d2327;
+}
