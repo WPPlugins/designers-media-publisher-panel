@@ -8,13 +8,24 @@ Stable tag: 2.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Integrate the AutoKit shoppable materials cart into your WordPress crochet patterns with exclusions, cart health checks, and diagnostics.
+Integrate the AutoKit shoppable materials cart into your WordPress crochet pattern posts with exclusions, cart health checks, and diagnostics.
 
 == Description ==
 
-AutoKit inserts an interative or optionally one-click-to-cart material shopping widget including recommended yarn and its variants, hooks, and notions into in your crochet patterns.
+AutoKit inserts a shopping widget including recommended yarn, hooks, and notions into in you crochet patterns.
 
-Built for crochet bloggers and knit designers, the **AutoKit Publisher Panel** makes it easy to integrate with our services while dislcuding our core script from loading unesserilily, adjust the position of the widgets, keep track of cart preparations and much more.
+Built for crochet bloggers and pattern designers, the **AutoKit Publisher Panel** manages script loading, site verification, cart health monitoring, and page-level exclusions without requiring manual theme edits or API keys.
+
+= Key Features =
+
+* **Modular Publisher Panel:** Dedicated WordPress admin screens for **Dashboard**, **Cart Status**, **Widget Excludes**, **Diagnostics**, and **Help & FAQ** under the **AutoKit** menu.
+* **Verified Integration & Site Protection:** Validates site onboarding status against an eligible published post before activating JavaScript Integration, and automatically pauses front-end loading with a **Check Again & Enable** workflow if a site is not yet onboarded or is paused.
+* **Cart Status, Preview & Background Sync:** Track which pattern posts are active, see whether a cart is assigned, preview assigned carts directly on the front end, and run rate-limited background status checks (**Check All**) across your library.
+* **Cart Health Monitoring:** Automatically checks pattern posts for a recognized Materials heading (such as *Materials*, *Supplies*, or *What You Need*) or a custom widget placement, displaying actionable warnings in both the **Cart Status** table and the post editor.
+* **Custom Widget Placement (`[my_autokit_widget]` & Block):** By default, AutoKit places the cart near your Materials section. When you want exact control, insert the **AutoKit Widget** Gutenberg block or use the **Insert AutoKit Widget** button in the Classic Editor to place `[my_autokit_widget]` anywhere in a post.
+* **Automatic Default Exclusions:** Category pages, tag archives, taxonomy archives, WordPress Pages, the homepage/blog index, search results, 404 pages, media attachments, and non-public post types are excluded automatically to keep your site fast. Public custom post types are supported out of the box.
+* **Granular Widget Excludes:** Exclude individual posts by full URL, path slug, wildcard path (e.g., `/roundups/*`), post ID, or category, disable AutoKit per post from the editor sidebar, or enable **Disable Admin Widget** to hide the widget for logged-in editors and administrators.
+* **Built-In Diagnostics & Optimizer Compatibility:** Test connectivity to AutoKit, scan your latest post for duplicate script installations, toggle an admin-only HTML status comment, copy system information for support, or reset plugin settings to defaults.
 
 == External Services ==
 
